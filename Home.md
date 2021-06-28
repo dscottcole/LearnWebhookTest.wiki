@@ -1,3 +1,1 @@
-Welcome to the LearnWebhookTest wiki!
-
-Gollum event
+Testing Webhook
